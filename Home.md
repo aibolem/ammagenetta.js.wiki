@@ -4,3 +4,8 @@ https://aibolem.github.io/ammagenetta.js/music/demos/index.html
 
 
 ![image](https://github.com/user-attachments/assets/08a6149e-0805-4b33-8739-ef182eb2dca5)
+
+
+https://aibolem.github.io/ammagenetta.js/docs/index.html
+
+![image](https://github.com/user-attachments/assets/20fadb2c-30e5-4c81-9865-e36e2c898161)
